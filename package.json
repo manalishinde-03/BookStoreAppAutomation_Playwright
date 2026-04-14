@@ -1,0 +1,15 @@
+{
+  "name": "demoqa-bookstore-playwright",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript automation test suite for DemoQA Book Store application.",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test",
+    "test:report": "npx playwright show-report",
+    "test:ci": "npx playwright test --reporter=list --workers=1",
+    "codegen": "npx playwright codegen"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
